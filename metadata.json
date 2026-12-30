@@ -1,0 +1,6 @@
+{
+  "name": "BoardVerse",
+  "description": "Play. Roll. Win. Classic offline Ludo and Snakes & Ladders board games with smart AI opponents, local multiplayer, stats, and match saving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
